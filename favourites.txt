@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Biryani
 Raita
 Salad
+=======
+Ghajini
+The Dark Knight Rises
+Jurassic Park
+>>>>>>> movies
